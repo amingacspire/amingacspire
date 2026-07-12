@@ -12,10 +12,12 @@ I lead an engineering team delivering Microsoft 365, Azure Virtual Desktop, Entr
 
 ## Featured
 
-| Repo | What it is |
+| Link | What it is |
 |------|-----------|
+| [mingasolutions.com/tools](https://mingasolutions.com/tools/) | 12 free browser-based IT tools: email security checker, DMARC report analyzer, DNS/reverse DNS, WHOIS, header analyzer, speed test, and more. Nothing logged. |
 | [prompt-library](https://github.com/amingacspire/prompt-library) | Battle-tested LLM prompts for IT operations, plus the agentic patterns behind them |
-| [andrew-minga-portfolio](https://github.com/amingacspire/andrew-minga-portfolio) | Source for my portfolio site, built with Claude Code |
+| [andrew-minga-portfolio](https://github.com/amingacspire/andrew-minga-portfolio) | Source for my portfolio and tools site, built with Claude Code |
+| [Blog](https://mingasolutions.com/blog/) | Azure, MSP automation, and AI tooling. What actually worked, including the parts that didn't. |
 
 ## Certifications
 
