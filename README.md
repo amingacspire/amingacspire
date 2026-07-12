@@ -14,10 +14,10 @@ I lead an engineering team delivering Microsoft 365, Azure Virtual Desktop, Entr
 
 | Link | What it is |
 |------|-----------|
-| [mingasolutions.com/tools](https://mingasolutions.com/tools/) | 12 free browser-based IT tools: email security checker, DMARC report analyzer, DNS/reverse DNS, WHOIS, header analyzer, speed test, and more. Nothing logged. |
+| [andrewminga.com/tools](https://andrewminga.com/tools/) | 12 free browser-based IT tools: email security checker, DMARC report analyzer, DNS/reverse DNS, WHOIS, header analyzer, speed test, and more. Nothing logged. |
 | [prompt-library](https://github.com/amingacspire/prompt-library) | Battle-tested LLM prompts for IT operations, plus the agentic patterns behind them |
 | [andrew-minga-portfolio](https://github.com/amingacspire/andrew-minga-portfolio) | Source for my portfolio and tools site, built with Claude Code |
-| [Blog](https://mingasolutions.com/blog/) | Azure, MSP automation, and AI tooling. What actually worked, including the parts that didn't. |
+| [Blog](https://andrewminga.com/blog/) | Azure, MSP automation, and AI tooling. What actually worked, including the parts that didn't. |
 
 ## Certifications
 
@@ -25,6 +25,6 @@ Microsoft Certified: Azure Solutions Architect Expert (AZ-305) | Azure Administr
 
 ## Find me
 
-- **Portfolio:** [mingasolutions.com](https://mingasolutions.com)
+- **Portfolio:** [andrewminga.com](https://andrewminga.com)
 - **LinkedIn:** [andrew-minga](https://www.linkedin.com/in/andrew-minga-ba933587/)
 - **X:** [@DrewMinga](https://x.com/DrewMinga)
